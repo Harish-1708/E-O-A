@@ -5,7 +5,6 @@ schedule:
   send_days:
   - mon
   - tue
-  - wed
 sending:
   daily_limit: 200
   sender_rotation: true
